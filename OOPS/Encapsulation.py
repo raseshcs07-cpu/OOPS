@@ -38,3 +38,20 @@ obj = hello()
 obj.info()
 
 # print(obj.__a)
+
+
+class Demo:
+    def __init__(self):
+        self.name = "Public Member"
+        self._age = 21
+        self.__salary = 50000
+
+    def show(self):
+        print("Inside The class: ")
+        print("Public: ", self.name)
+        print("Protected: ", self._age)
+        print("Private: ", self.__salary)
+
+obj = Demo()
+obj.show()
+# print(obj.__salary)
