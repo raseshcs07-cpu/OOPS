@@ -91,7 +91,7 @@ print(check(200))
 
 
 squares = lambda *args : sum(args)
-print(square(10,2,30,40))
+print(squares(10,2,30,40))
 
 
 
